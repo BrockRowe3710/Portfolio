@@ -1,2 +1,2 @@
 # Portfolio
-College or Personal Projects
+Personal Projects
