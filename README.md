@@ -1,2 +1,5 @@
 # Portfolio
-Personal Projects
+This portfolio has some personal projects that I've taken on as I work through my Bachelor's Degree in Computer Science with a specialization in Computational Data Science at Bowling Green State University.
+
+## ABOUT ME
+I'm a Computer Science student at Bowlng Green State University who loves anything to do with math and problem solving. I've been learning to program since I was a junior in high school, where I attempted to learn some Python through online courses such as Harvard's CS50P. Once I got into BGSU, I started developing small programs in C++, where I learned to master the fundamentals of object-oriented programming. Currently, I'm looking into data science and analysis, where I can practice Python and use Jupyter Notebooks to further my development skills. I'm also an officer of BGSU's "Capture the Flag" cybersecurity club, where I get to connect with other students frequently to discuss and learn about modern trends in computer science.
